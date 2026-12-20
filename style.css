@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f0e7;
+    color: #49301f;
+}
+
+
+header {
+    background-color: #93451f;
+    width: 200px;
+    height: 100vh;
+    position: fixed;
+    padding-top: 40px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 18px;
+}
+
+nav a:hover {
+    background-color: #b8742e;
+}
+
+main {
+    margin-left: 200px;
+    padding: 40px;
+}
+
+
+#accueil {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.presentation {
+    max-width: 750px;
+}
+
+.presentation h1 {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    color: #25201c;
+}
+
+.presentation h2 {
+    color: #93451f;
+    margin-top: 15px;
+}
+
+.presentation p {
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+
+section {
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #93451f;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #b8742e;
+    margin-bottom: 10px;
+}
+
+
+p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.formation {
+    background-color: white;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.date {
+    color: #b8742e;
+}
+
+
+.experience {
+    background-color: white;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+
+.categorie {
+    margin-top: 25px;
+}
+
+.liste-competences {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.competence {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.certification {
+    background-color: white;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+
+section a {
+    color: #93451f;
+}
+
+.video {
+    margin-top: 30px;
+}
+
+.video iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+#image img {
+    margin-top: 20px;
+}
+
+#photos img {
+    width: 30%;
+    margin: 10px;
+}
